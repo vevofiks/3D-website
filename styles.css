@@ -1,0 +1,196 @@
+/* ---------- GLOBAL RESETS ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Neue Haas Grotesk Display Pro", sans-serif;
+  text-transform: uppercase;
+}
+
+html, body {
+  width: 100vw;
+  height: auto;
+  overflow-x: hidden;
+  background: #fefdfd;
+}
+
+/* ---------- MEDIA & ELEMENTS ---------- */
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+/* ---------- TYPOGRAPHY ---------- */
+h1 {
+  text-align: center;
+  font-size: 10vw;
+  font-weight: 300;
+  line-height: 100%;
+}
+
+h2 {
+  font-size: 2.5vw;
+  font-weight: 500;
+  line-height: 120%;
+  text-align: center;
+}
+
+p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 150%;
+  text-align: center;
+  color: #000;
+}
+
+/* ---------- SECTIONS LAYOUT ---------- */
+.model {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #fefdfd;
+  z-index: 1;
+}
+
+section {
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+  padding: 2em 0;
+  z-index: 2;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero h1 {
+  margin-bottom: 0.25em;
+}
+
+.hero p {
+  width: 55%;
+  max-width: 700px;
+}
+
+/* ---------- INFO SECTION ---------- */
+.info {
+  gap: 2.5em;
+
+}
+
+.info .tags {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2em;
+}
+
+.info .tags{
+  width: auto;
+  background: #000;
+  color: #fff;
+  padding: 0.5em 1em;
+  border-radius: 30px;
+  font-size: 12px;
+  max-width: 800px;
+
+}
+.info p {
+  width: 60%;
+  font-weight: 400;
+  text-align: center;
+}
+
+.info h2 {
+  max-width: 80%;
+  font-weight: 500;
+}
+
+/* ---------- SCANNER SECTION ---------- */
+.scanner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3em;
+  position: relative;
+}
+
+.scan-info {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 2em;
+}
+
+.scan-container {
+  width: 280px;
+  height: 480px;
+  border: 1px solid #000;
+  border-radius: 0.5em;
+  background: #fff;
+  z-index: 3;
+}
+
+.barcode {
+  position: absolute;
+  bottom: 2em;
+  left: 2em;
+  width: 200px;
+  height: 100px;
+}
+
+.purchased {
+  position: absolute;
+  bottom: 2em;
+  right: 2em;
+  padding: 0.5em 3em;
+  font-size: 14px;
+  border: 1px solid red;
+  border-radius: 30px;
+  background: transparent;
+}
+
+.purchased p {
+    color: red;
+    font-weight: 400;
+}
+
+/* ---------- OUTRO SECTION ---------- */
+.outro {
+  width: 70%;
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* ---------- LENIS SCROLL FIX ---------- */
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  scroll-behavior: clip;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
